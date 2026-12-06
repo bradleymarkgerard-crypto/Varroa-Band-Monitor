@@ -1,0 +1,6 @@
+VARROA BAND MONITOR
+Copyright © 2026 Mark Gerard Bradley, to the extent rights are held by him.
+Free for hobbyist and commercial beekeepers, education and research.
+See LICENSE.txt for permissions and restrictions.
+Developed with AI assistance; third-party rights and applicable law are respected. No claim is made to exclusive rights in mathematical ideas, scientific facts or unprotectable material.
+Official project: https://github.com/bradleymarkgerard-crypto/Varroa-Band-Monitor

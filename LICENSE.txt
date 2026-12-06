@@ -1,0 +1,14 @@
+VARROA BAND MONITOR — FREEWARE LICENCE (draft v1.0)
+Copyright © 2026 Mark Gerard Bradley, to the extent rights are held by him.
+
+1. Permission. You may access, download, install and use the official application without charge for personal, hobbyist, commercial beekeeping, educational and scientific research purposes. You may inspect its source code and algorithms, and make private copies or modifications for those purposes. You may share the official application link freely.
+
+2. Restrictions. Except where applicable law or an applicable third-party licence permits otherwise, you may not sell, rent, sublicense for payment, charge for access to, commercially redistribute, or bundle the application or its protected components into a paid product or service without prior written permission from the rights holder. Public redistribution of modified or rebranded versions requires prior written permission. Redistribution of unmodified copies free of charge is permitted provided this licence, copyright notices, original branding and experimental-use warnings remain intact. Ordinary paid beekeeping, teaching, research and consulting activities using the application as a tool are not prohibited; the restriction concerns commercial exploitation of the application itself.
+
+3. Attribution and scope. Do not remove or misrepresent copyright or attribution notices, or imply endorsement by the original developer. This licence applies only to rights held by the licensor; it does not claim ownership of third-party materials, scientific facts, mathematical ideas, or material not protected by applicable law. Third-party terms and GitHub platform terms remain applicable. No trademark rights are granted.
+
+4. Experimental status. This software is experimental, calibrated on a limited dataset, and not independently validated. It is not a substitute for representative alcohol washes or professional advice. No warranty is given as to accuracy, fitness, availability or safety. To the maximum extent permitted by applicable law, the rights holder is not liable for losses arising from use. Nothing excludes rights or remedies that cannot lawfully be excluded.
+
+5. Permissions. Rights not expressly granted are reserved to the extent permitted by law. Requests for additional permissions may be made through the official GitHub repository. This licence does not retroactively revoke permissions previously granted.
+
+Official project: https://github.com/bradleymarkgerard-crypto/Varroa-Band-Monitor
